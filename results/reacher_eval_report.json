@@ -1,0 +1,18 @@
+{
+  "checkpoint": "/content/drive/MyDrive/ami_jepa_a100_dinov2_reacher/ckpt_step_2500.pt",
+  "step": 2500,
+  "preset": "base",
+  "backbone": "vit_small_patch14_dinov2.lvd142m",
+  "img_size": 112,
+  "device": "cuda",
+  "heldout_eff_rank": 15.1,
+  "world_model_cos_1step": 0.9773,
+  "world_model_cos_3step": 0.9669,
+  "world_model_cos_5step": 0.9623,
+  "intact_phys_action_mae": 0.0306,
+  "clutter_4block_cosine_stability": 0.9754,
+  "system1_batch_latency_ms": 0.63,
+  "system1_critic_energy": 0.5506,
+  "system2_critic_energy": 0.3665,
+  "system2_energy_reduction_pct": 33.44
+}

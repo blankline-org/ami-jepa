@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.safetensors
+*.hdf5
+*.h5
+.tmp_mujoco/
+.libero_cfg/
+data/
+checkpoints/
+open_solved_jepa/
+LIBERO/
+.venv/
+venv/
+.DS_Store

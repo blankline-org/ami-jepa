@@ -1,0 +1,19 @@
+{
+  "checkpoint": "/content/drive/MyDrive/ami_jepa_libero_v3_hybrid/ckpt_step_4000.pt",
+  "preset": "base",
+  "backbone": "vit_small_patch14_dinov2.lvd142m",
+  "clutter_blocks": 0,
+  "suites": {
+    "libero_10": {
+      "success_rate_pct": 10.0,
+      "succeeded": 3,
+      "total": 30,
+      "mean_latency_ms": 17.26,
+      "failure_breakdown": {
+        "LIFTED_BUT_MISSED_DROP": 14,
+        "MISSED_GRASP": 7,
+        "NEVER_CLOSED_GRIP": 6
+      }
+    }
+  }
+}
