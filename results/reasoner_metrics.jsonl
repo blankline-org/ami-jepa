@@ -1,0 +1,17 @@
+{"step": 1, "loss": 3.3201, "wm_loss": 0.5542, "sadl_loss": 1.8812, "step_cos": 0.7783, "pair_acc": 0.8007, "e_pos": 0.9557, "e_neg": 1.1229, "eff_rank": 248.3}
+{"step": 50, "loss": 1.2905, "wm_loss": 0.3463, "sadl_loss": 0.5736, "step_cos": 0.8607, "pair_acc": 0.9041, "e_pos": 0.4223, "e_neg": 1.7009, "eff_rank": 247.2}
+{"step": 100, "loss": 1.2129, "wm_loss": 0.3695, "sadl_loss": 0.5488, "step_cos": 0.8505, "pair_acc": 0.9225, "e_pos": 0.4988, "e_neg": 2.0413, "eff_rank": 257.3}
+{"step": 150, "loss": 1.1832, "wm_loss": 0.4282, "sadl_loss": 0.5357, "step_cos": 0.8259, "pair_acc": 0.9336, "e_pos": 0.5418, "e_neg": 2.2036, "eff_rank": 266.0}
+{"step": 200, "loss": 1.1561, "wm_loss": 0.4053, "sadl_loss": 0.5359, "step_cos": 0.8344, "pair_acc": 0.9299, "e_pos": 0.4004, "e_neg": 1.9692, "eff_rank": 262.0}
+{"step": 250, "loss": 1.0935, "wm_loss": 0.409, "sadl_loss": 0.5227, "step_cos": 0.8321, "pair_acc": 0.941, "e_pos": 0.701, "e_neg": 2.198, "eff_rank": 264.4}
+{"step": 300, "loss": 0.9745, "wm_loss": 0.3655, "sadl_loss": 0.5343, "step_cos": 0.8496, "pair_acc": 0.9262, "e_pos": 0.9091, "e_neg": 2.6279, "eff_rank": 264.0}
+{"step": 350, "loss": 0.9197, "wm_loss": 0.3485, "sadl_loss": 0.5483, "step_cos": 0.8562, "pair_acc": 0.941, "e_pos": 0.4413, "e_neg": 2.3433, "eff_rank": 266.0}
+{"step": 400, "loss": 0.9165, "wm_loss": 0.3576, "sadl_loss": 0.5039, "step_cos": 0.8522, "pair_acc": 0.941, "e_pos": 0.2267, "e_neg": 1.8511, "eff_rank": 266.0}
+{"step": 450, "loss": 0.924, "wm_loss": 0.3826, "sadl_loss": 0.4887, "step_cos": 0.8415, "pair_acc": 0.9373, "e_pos": 0.4322, "e_neg": 2.2341, "eff_rank": 268.9}
+{"step": 500, "loss": 0.8569, "wm_loss": 0.3569, "sadl_loss": 0.4838, "step_cos": 0.852, "pair_acc": 0.9299, "e_pos": 0.2621, "e_neg": 2.0734, "eff_rank": 270.0}
+{"step": 550, "loss": 0.8799, "wm_loss": 0.3632, "sadl_loss": 0.4795, "step_cos": 0.8492, "pair_acc": 0.9446, "e_pos": 0.2524, "e_neg": 2.0809, "eff_rank": 273.1}
+{"step": 600, "loss": 0.8209, "wm_loss": 0.3772, "sadl_loss": 0.4478, "step_cos": 0.8432, "pair_acc": 0.9336, "e_pos": 0.1999, "e_neg": 1.9489, "eff_rank": 275.9}
+{"step": 650, "loss": 0.8826, "wm_loss": 0.3983, "sadl_loss": 0.4298, "step_cos": 0.8344, "pair_acc": 0.9373, "e_pos": 0.1896, "e_neg": 1.9322, "eff_rank": 279.5}
+{"step": 700, "loss": 0.8337, "wm_loss": 0.368, "sadl_loss": 0.4387, "step_cos": 0.8471, "pair_acc": 0.9483, "e_pos": 0.1966, "e_neg": 1.9839, "eff_rank": 280.5}
+{"step": 750, "loss": 0.8231, "wm_loss": 0.3621, "sadl_loss": 0.4418, "step_cos": 0.8496, "pair_acc": 0.941, "e_pos": 0.1908, "e_neg": 1.9927, "eff_rank": 283.1}
+{"step": 800, "loss": 0.8392, "wm_loss": 0.3891, "sadl_loss": 0.4104, "step_cos": 0.8382, "pair_acc": 0.9336, "e_pos": 0.1908, "e_neg": 1.9764, "eff_rank": 285.6}

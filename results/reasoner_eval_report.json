@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "gsm8k": {
+    "n_eval": 150,
+    "k_cands": 8,
+    "system1_greedy_pct": 34.67,
+    "majority_vote_pct": 44.67,
+    "ami_jepa_best_pct": 47.33,
+    "ami_jepa_evote_pct": 52.0,
+    "mean_energy_correct": 0.2798,
+    "mean_energy_wrong": 1.5169
+  },
+  "arc_challenge": {
+    "n_eval": 150,
+    "system1_greedy_pct": 25.33,
+    "ami_jepa_energy_pct": 50.67
+  }
+}

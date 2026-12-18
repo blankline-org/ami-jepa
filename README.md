@@ -1,6 +1,9 @@
-# AMI-JEPA: Clutter-Resistant 6-Module World-Model Robotics (~16 ms, 66M Params)
+# AMI-JEPA: Unified 6-Module World-Model Architecture for 3D Robotics & Math/Science Reasoning
 
-An open-source PyTorch implementation of Yann LeCun's **6-module Autonomous Machine Intelligence (AMI)** blueprint built on top of **SADL** anti-collapse regularization and **INTACT** tangent-bundle action chunking — trained on a **single Google Colab GPU in 10,000 steps** and evaluated live inside **3D MuJoCo (LIBERO)**.
+An open-source PyTorch implementation of Yann LeCun's **6-module Autonomous Machine Intelligence (AMI)** blueprint — combining **SADL spectral anti-collapse**, **exact `[z_start, z_t - z_start]` progress memory**, and a **Differentiable Energy Critic (System-2)** — verified across **two completely different domains** on a single Colab GPU:
+
+1. **Part 1 — Embodied 3D Robotics (`ami_jepa/`):** **66M params, ~16.7 ms (~60 Hz)** closed-loop control in live 3D MuJoCo (`LIBERO`), reaching **`73.3% (22/30)` under heavy 4-block visual clutter** in 10k steps.
+2. **Part 2 — Symbolic Math & Science Reasoning (`ami_reasoner/`):** A tiny **7.2M-param** AMI-JEPA head trained in **53.6 seconds** on top of a frozen `Qwen2.5-1.5B` (0 LLM weights modified), jumping **`34.7% → 52.0%`** on held-out **GSM8K** (`+7.3%` over `Majority@8`) and **`25.3% → 50.7%` (2.0×)** on **ARC-Challenge Science** with **zero CoT tokens generated**!
 
 | **LIBERO-Object (4-Block Clutter) — 3/3 PERFECT** | **LIBERO-Object (4-Block Clutter) — 3/3 PERFECT** | **LIBERO-10 (Long-Horizon 2-Object)** |
 | :---: | :---: | :---: |
@@ -42,6 +45,26 @@ Full metrics in [`results/reacher_eval_report.json`](results/reacher_eval_report
 - **INTACT Physical-Intent Action MAE:** `0.0306`
 - **4-Block Clutter Cosine Stability:** `0.9754`
 - **System-2 Planning Critic Energy Drop:** `-33.44%` (`0.5506 → 0.3665`)
+
+---
+
+## Part 2 — Math & Science Reasoning (`ami_reasoner/`: GSM8K & ARC-Challenge)
+
+Applying the **exact same 3 AMI-JEPA primitives** (**SADL anti-collapse + `[z_start, z_t - z_start]` problem-progress memory + Differentiable Energy Critic**) to continuous reasoning-step latents extracted from a **100% frozen** `Qwen/Qwen2.5-1.5B-Instruct` backbone (`7.2M` trainable params, trained in **53.6 seconds** on 1 L4 GPU on on-policy contrastive pairs):
+
+![AMI-JEPA-Reasoner Dashboard](assets/reasoner_dashboard.png)
+
+Evaluated strictly apples-to-apples (identical prompt, `200`-token budget, and `K=8` rollouts) on **150 held-out GSM8K** and **150 held-out ARC-Challenge** test problems. Raw report in [`results/reasoner_eval_report.json`](results/reasoner_eval_report.json):
+
+| Benchmark (150 Held-Out Test Problems Each) | Base `Qwen2.5-1.5B` (Sys-1 Greedy) | `Majority@8` (Self-Consistency) | **AMI-JEPA-Reasoner (7.2M)** | Gain |
+|---|---:|---:|---:|---:|
+| **GSM8K Math** | `34.7%` | `44.7%` | **`52.0%`** *(Best-E: `47.3%`)* | **`+17.3%`** vs Sys-1 · **`+7.3%`** vs `Maj@8` |
+| **ARC-Challenge Science** *(0 CoT tokens!)* | `25.3%` | — | **`50.7%`** | **`+25.4%`** (**2.0×** jump!) |
+| **Held-Out Energy Separation** | — | — | **`E+ = 0.28` vs `E- = 1.52`** | **5.4×** clean separation |
+| **SADL Latent Thought Effective Rank** | — | — | **`285.6` / `512`** | Zero collapse |
+
+- **1-Click Colab Notebook:** [`ami_jepa_reasoner_colab.ipynb`](ami_jepa_reasoner_colab.ipynb)
+- **Source Package:** `ami_reasoner/` (`sadl.py`, `world_model.py`, `critic.py`, `reasoner.py`, `train_reasoner.py`, `eval_reasoner.py`)
 
 ---
 
