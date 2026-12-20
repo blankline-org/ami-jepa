@@ -66,4 +66,4 @@ Metrics in [`results/reacher_eval_report.json`](results/reacher_eval_report.json
 ---
 
 ## Acknowledgements & License
-Built on top of open-source work from **SADL** (`zju3dv/SADL`), **INTACT-JEPA** / **`open_solved_jepa`** (`vanwayplus/open_solved_jepa`), **DINOv2** (Meta AI), **SigLIP** (Google), and **LIBERO**. Released under the [MIT License](LICENSE).
+Built on top of open-source work from **SADL** (`zju3dv/SADL`), **INTACT-JEPA** / **`open_solved_jepa`** (`vanwayplus/open_solved_jepa`), **DINOv2** (Meta AI), **SigLIP** (Google), and **LIBERO**. Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
